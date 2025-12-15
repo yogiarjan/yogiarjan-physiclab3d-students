@@ -1,0 +1,5 @@
+{
+  "name": "PhysiLab 3D",
+  "description": "An interactive 3D physics laboratory for students featuring simulations for Projectile Motion, Orbital Mechanics, and Pendulums, integrated with an AI teaching assistant.",
+  "requestFramePermissions": []
+}
